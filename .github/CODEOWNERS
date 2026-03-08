@@ -1,0 +1,12 @@
+# Default owners for everything
+*                       @rizwan66
+
+# Terraform files require platform team review
+*.tf                    @rizwan66
+*.tfvars                @rizwan66
+
+# Workflow files require DevOps lead review
+.github/workflows/      @rizwan66
+
+# Documentation can be reviewed by anyone on the team
+*.md                    @rizwan66
